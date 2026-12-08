@@ -1,4 +1,5 @@
 instance_eval(File.read(File.join(__dir__, "Brewfile.common")))
 cask 'brave-browser'
-cask 'iina'
+cask 'discord'
 cask 'dropbox'
+cask 'iina'
